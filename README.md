@@ -29,7 +29,7 @@ ROS 2 Humble ve Nav2 (`nav2_simple_commander` / `BasicNavigator`) kullanılarak 
 4. **Gezgin Düğümü:**
    ```bash
    source /opt/ros/humble/setup.bash
-   ROS_DOMAIN_ID=30
+   export ROS_DOMAIN_ID=30
    export TURTLEBOT3_MODEL=burger
    export AMENT_PREFIX_PATH="$HOME/turtlebot3_ws/install/tb3_gezgin_py: $AMENT_PREFIX_PATH"
    export PYTHONPATH="$HOME/turtlebot3_ws/install/tb3_gezgin_py/lib/python3.10/site-packages:$PYTHONPATH"
