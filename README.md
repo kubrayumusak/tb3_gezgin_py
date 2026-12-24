@@ -20,12 +20,14 @@ ROS 2 Humble ve Nav2 (`nav2_simple_commander` / `BasicNavigator`) kullanılarak 
    ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
    
 2. **Nav2 + RViz2:**
+   ```bash
    source /opt/ros/humble/setup.bash
    export ROS_DOMAIN_ID=30
    export TURTLEBOT3_MODEL=burger
    ros2 launch turtlebot3_navigation2 navigation2.launch.py       use_sim_time:=True map:=$HOME/turtlebot3_ws/src/tb3_gezgin_py/maps/map.yaml
 
-3. **Gezgin Düğümü:**
+4. **Gezgin Düğümü:**
+   ```bash
    source /opt/ros/humble/setup.bash
    ROS_DOMAIN_ID=30
    export TURTLEBOT3_MODEL=burger
